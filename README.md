@@ -1,102 +1,139 @@
+
+<!-- ================= HEADER BANNER ================= -->
+
+<div align="center">
+  <img src="./profile-header.svg" width="100%" alt="Harshad Phirangi Profile Banner"/>
+</div>
+
+<br/>
+
+<!-- ================= INTRODUCTION ================= -->
+
+<h1 align="center">Hi 👋, I'm Harshad Phirangi</h1>
+
+<h3 align="center">
+  MCA Student | Data Analytics | Business Intelligence
+</h3>
+
 <p align="center">
-  <img src="./profile-header.svg" width="100%" alt="Harshad Phirangi - Developer Banner"/>
+  Building practical solutions through data, technology and continuous learning.
 </p>
+
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=harshadp-dev&label=Profile%20Views&color=2563eb&style=flat" alt="Profile Views"/>
+</p>
+
+---
+
+<!-- ================= ABOUT ME ================= -->
+
+## 👨‍💻 About Me
+
+Hello! I'm **Harshad Phirangi**, an MCA student passionate about programming, data analytics and building technology-driven solutions.
+
+- 🎓 Currently pursuing Master of Computer Applications (MCA).
+- 📊 Interested in Data Analytics and Business Intelligence.
+- 🐍 Working with Python and data analysis tools.
+- 📈 Exploring data visualization and meaningful insights.
+- 💡 Interested in solving real-world problems using technology.
+- 🚀 Continuously learning and improving through practical projects.
+
+---
+
+<!-- ================= TECHNICAL SKILLS ================= -->
+
+## 🛠️ Technical Skills
+
+### Programming Languages
+
+<p>
+  <img src="https://skillicons.dev/icons?i=python,java,html,css,js" />
+</p>
+
+### Data Analytics & Visualization
+
+<p>
+  <img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white"/>
+  <img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Power%20BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black"/>
+  <img src="https://img.shields.io/badge/Excel-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Plotly-3F4F75?style=for-the-badge&logo=plotly&logoColor=white"/>
+</p>
+
+### Database & Tools
+
+<p>
+  <img src="https://skillicons.dev/icons?i=mongodb,mysql,sqlite,git,github,vscode" />
+</p>
+
+---
+
+<!-- ================= PROJECTS ================= -->
+
+## 🚀 Featured Projects
+
+### 📊 AI-Powered Business Intelligence Web Application
+
+- Developing an interactive business intelligence dashboard.
+- Working with supermarket sales data.
+- Exploring sales analytics and data visualization.
+- Building features for reporting and business insights.
+
+**Technologies:** Python, Pandas, React.js, MongoDB, Power BI.
+
+---
+
+<!-- ================= GITHUB STATISTICS ================= -->
+
+## 📈 GitHub Statistics
+
 <div align="center">
 
-# HARSHAD PHIRANGI
+<img height="180em" src="https://github-readme-stats.vercel.app/api?username=harshadp-dev&show_icons=true&theme=tokyonight&hide_border=true&count_private=true"/>
 
-### Python Developer | Data Analytics | Business Intelligence
-
-Building practical solutions through code, data and technology.
-
-[![GitHub](https://img.shields.io/badge/GitHub-harshadp--dev-181717?style=for-the-badge&logo=github)](https://github.com/harshadp-dev)
-
-[![Profile Views](https://komarev.com/ghpvc/?username=harshadp-dev&style=for-the-badge&color=2563EB)](https://github.com/harshadp-dev)
+<img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=harshadp-dev&layout=compact&theme=tokyonight&hide_border=true"/>
 
 </div>
 
 ---
 
-## About Me
+## 🔥 GitHub Contribution Streak
 
-Hello! I'm **Harshad Phirangi**, an MCA student passionate about programming, data analytics and building technology-driven solutions.
-
-- 🎓 Currently pursuing Master of Computer Applications (MCA).
-- 💻 Interested in Python development and software engineering.
-- 📊 Exploring Data Analytics and Business Intelligence.
-- 🚀 Building practical projects to strengthen my technical skills.
-- 🌱 Continuously learning and improving through hands-on development.
+<div align="center">
+  <img src="https://streak-stats.demolab.com?user=harshadp-dev&theme=tokyonight&hide_border=true" alt="GitHub Streak"/>
+</div>
 
 ---
 
-## Technical Skills
+<!-- ================= CURRENT FOCUS ================= -->
 
-### Programming Languages
+## 🎯 Current Focus
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
-
-### Data Analytics
-
-![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
-![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
-![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)
-![Excel](https://img.shields.io/badge/Excel-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white)
-
-### Web Development
-
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-
-### Databases & Tools
-
-![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
-![SQLite](https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+- Strengthening Data Analytics skills.
+- Improving Python programming.
+- Learning advanced SQL and database management.
+- Developing interactive dashboards.
+- Building practical projects.
+- Exploring Business Intelligence solutions.
 
 ---
 
-## Featured Projects
+<!-- ================= CONNECT ================= -->
 
-### 1. AI-Powered Business Intelligence
+## 🤝 Let's Connect
 
-A business intelligence application focused on analysing supermarket sales data and presenting meaningful business insights.
-
-**Focus:** Data Analytics · Business Intelligence · Dashboard Development
-
-[View Repository](https://github.com/harshadp-dev/ai-powered-business-intelligence)
-
-### 2. 3D Jewellery Viewer
-
-An interactive web-based jewellery viewing project using A-Frame technology.
-
-**Focus:** HTML · 3D Visualisation · Web Development
-
-[View Repository](https://github.com/harshadp-dev/jewellery-viewer)
+<p align="center">
+  <a href="https://github.com/harshadp-dev">
+    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
+  </a>
+</p>
 
 ---
-
-## Currently Exploring
-
-- Advanced Python Programming
-- Data Analytics and Visualisation
-- Business Intelligence
-- Software Development
-- Database Management
-
----
-
-## Connect With Me
 
 <div align="center">
 
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/harshadp-dev)
+### 💡 "Turning Data Into Insights, And Ideas Into Solutions."
 
-**Thanks for visiting my profile!**
-
-*Learn. Build. Analyse. Improve.*
+**Thanks for visiting my profile!** 🚀
 
 </div>
