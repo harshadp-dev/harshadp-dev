@@ -1,4 +1,6 @@
-
+<p align="center">
+  <img src="./profile-header.svg" width="100%" alt="Harshad Phirangi - Developer Banner"/>
+</p>
 <div align="center">
 
 # HARSHAD PHIRANGI
