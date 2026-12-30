@@ -89,18 +89,33 @@ Hello! I'm **Harshad Phirangi**, an MCA student passionate about programming, da
 
 <div align="center">
 
-<img height="180em" src="https://github-readme-stats.vercel.app/api?username=harshadp-dev&show_icons=true&theme=tokyonight&hide_border=true&count_private=true"/>
+  <img
+    src="https://github-stats-extended.vercel.app/api?username=harshadp-dev&show_icons=true&theme=tokyonight&hide_border=true"
+    height="180"
+    alt="GitHub Statistics"
+  />
 
-<img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=harshadp-dev&layout=compact&theme=tokyonight&hide_border=true"/>
+  <img
+    src="https://github-stats-extended.vercel.app/api/top-langs/?username=harshadp-dev&layout=compact&theme=tokyonight&hide_border=true"
+    height="180"
+    alt="Top Languages"
+  />
 
 </div>
 
 ---
 
+<!-- ================= CONTRIBUTION STREAK ================= -->
+
 ## 🔥 GitHub Contribution Streak
 
 <div align="center">
-  <img src="https://streak-stats.demolab.com?user=harshadp-dev&theme=tokyonight&hide_border=true" alt="GitHub Streak"/>
+
+  <img
+    src="https://streak-stats.demolab.com?user=harshadp-dev&theme=tokyonight&hide_border=true"
+    alt="GitHub Contribution Streak"
+  />
+
 </div>
 
 ---
@@ -123,9 +138,11 @@ Hello! I'm **Harshad Phirangi**, an MCA student passionate about programming, da
 ## 🤝 Let's Connect
 
 <p align="center">
+
   <a href="https://github.com/harshadp-dev">
     <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
   </a>
+
 </p>
 
 ---
