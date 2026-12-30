@@ -3,69 +3,107 @@
      width="1280" height="400" viewBox="0 0 1280 400">
 
   <defs>
+    <!-- Background -->
     <linearGradient id="background" x1="0" y1="0" x2="1" y2="1">
       <stop offset="0%" stop-color="#111B3A"/>
       <stop offset="55%" stop-color="#091329"/>
       <stop offset="100%" stop-color="#050A16"/>
     </linearGradient>
 
+    <!-- Name gradient -->
     <linearGradient id="nameGradient" x1="0" y1="0" x2="1" y2="0">
       <stop offset="0%" stop-color="#FFFFFF"/>
       <stop offset="55%" stop-color="#C7D2FE"/>
       <stop offset="100%" stop-color="#60A5FA"/>
     </linearGradient>
 
+    <!-- Role badge -->
     <linearGradient id="badgeGradient" x1="0" y1="0" x2="1" y2="0">
       <stop offset="0%" stop-color="#1E3260"/>
       <stop offset="100%" stop-color="#101D38"/>
     </linearGradient>
 
+    <!-- Ambient glow -->
     <radialGradient id="ambientGlow">
       <stop offset="0%" stop-color="#2563EB" stop-opacity=".24"/>
       <stop offset="100%" stop-color="#050A16" stop-opacity="0"/>
     </radialGradient>
 
+    <!-- Dot pattern -->
     <pattern id="dotPattern" width="28" height="28"
              patternUnits="userSpaceOnUse">
-      <circle cx="2" cy="2" r="1" fill="#64748B" opacity=".25"/>
+      <circle cx="2" cy="2" r="1"
+              fill="#64748B" opacity=".25"/>
     </pattern>
 
-    <filter id="softGlow" x="-30%" y="-30%" width="160%" height="160%">
+    <!-- Glow filter -->
+    <filter id="softGlow" x="-50%" y="-50%"
+            width="200%" height="200%">
       <feGaussianBlur stdDeviation="7"/>
     </filter>
+
+    <!-- Typing animation mask -->
+    <clipPath id="typingClip">
+      <rect x="102" y="232" width="0" height="42">
+        <animate
+          attributeName="width"
+          values="0;305;305;0"
+          keyTimes="0;0.45;0.80;1"
+          dur="5s"
+          repeatCount="indefinite"/>
+      </rect>
+    </clipPath>
+
   </defs>
 
   <!-- Main background -->
-  <rect width="1280" height="400" rx="18" fill="url(#background)"/>
-  <rect width="1280" height="400" rx="18" fill="url(#ambientGlow)"/>
-  <rect width="1280" height="400" rx="18" fill="url(#dotPattern)"/>
+  <rect width="1280" height="400" rx="18"
+        fill="url(#background)"/>
 
-  <rect x="1" y="1" width="1278" height="398" rx="17"
-        fill="none" stroke="#263653" stroke-width="1.5"/>
+  <rect width="1280" height="400" rx="18"
+        fill="url(#ambientGlow)"/>
 
-  <!-- Decorative right-side technology pattern -->
+  <rect width="1280" height="400" rx="18"
+        fill="url(#dotPattern)"/>
+
+  <rect x="1" y="1" width="1278" height="398"
+        rx="17" fill="none"
+        stroke="#263653" stroke-width="1.5"/>
+
+  <!-- Right technology illustration -->
   <g opacity=".55">
+
     <circle cx="1050" cy="195" r="112"
             fill="none" stroke="#263B65" stroke-width="1.5"/>
+
     <circle cx="1050" cy="195" r="82"
-            fill="none" stroke="#334A75" stroke-width="1"/>
+            fill="none" stroke="#334A75"/>
+
     <circle cx="1050" cy="195" r="52"
-            fill="none" stroke="#365B94" stroke-width="1"/>
+            fill="none" stroke="#365B94"/>
+
     <path d="M938 195 H1162 M1050 83 V307"
-          stroke="#334A75" stroke-width="1"/>
+          stroke="#334A75"/>
+
     <circle cx="1050" cy="195" r="7" fill="#60A5FA"/>
+
     <circle cx="1050" cy="195" r="16"
-            fill="#60A5FA" opacity=".18" filter="url(#softGlow)"/>
+            fill="#60A5FA" opacity=".18"
+            filter="url(#softGlow)"/>
+
     <circle cx="1050" cy="83" r="4" fill="#D6B56D"/>
     <circle cx="1162" cy="195" r="4" fill="#60A5FA"/>
     <circle cx="1050" cy="307" r="4" fill="#60A5FA"/>
     <circle cx="938" cy="195" r="4" fill="#D6B56D"/>
+
   </g>
 
   <!-- Terminal header -->
-  <rect x="1" y="1" width="1278" height="56" rx="17"
+  <rect x="1" y="1" width="1278" height="56"
+        rx="17" fill="#0B1225"/>
+
+  <rect x="1" y="36" width="1278" height="21"
         fill="#0B1225"/>
-  <rect x="1" y="36" width="1278" height="21" fill="#0B1225"/>
 
   <line x1="0" y1="57" x2="1280" y2="57"
         stroke="#263653"/>
@@ -74,7 +112,8 @@
   <circle cx="57" cy="28" r="6" fill="#FBBF24"/>
   <circle cx="79" cy="28" r="6" fill="#34D399"/>
 
-  <text x="110" y="34" font-family="monospace"
+  <text x="110" y="34"
+        font-family="monospace"
         font-size="17" fill="#94A3B8">
     developer ~
     <tspan fill="#60A5FA">harshad@github</tspan>
@@ -82,9 +121,13 @@
   </text>
 
   <circle cx="1120" cy="28" r="5" fill="#34D399"/>
-  <text x="1138" y="34" font-family="monospace"
+
+  <text x="1138" y="34"
+        font-family="monospace"
         font-size="15" font-weight="bold"
-        fill="#34D399">BUILDING</text>
+        fill="#34D399">
+    BUILDING
+  </text>
 
   <!-- Accent line -->
   <rect x="78" y="102" width="75" height="4"
@@ -93,59 +136,99 @@
   <!-- Name -->
   <text x="75" y="181"
         font-family="Arial, Helvetica, sans-serif"
-        font-size="65" font-weight="bold"
+        font-size="65"
+        font-weight="bold"
         letter-spacing="-2"
         fill="url(#nameGradient)">
     HARSHAD PHIRANGI
   </text>
 
-  <!-- Professional role badge -->
+  <!-- Role badge -->
   <rect x="75" y="215" width="790" height="68"
-        rx="11" fill="url(#badgeGradient)"
-        stroke="#5575B8" stroke-width="1.5"/>
+        rx="11"
+        fill="url(#badgeGradient)"
+        stroke="#5575B8"
+        stroke-width="1.5"/>
 
-  <text x="102" y="258"
-        font-family="monospace"
-        font-size="26" font-weight="bold">
-    <tspan fill="#60A5FA">❯ </tspan>
-    <tspan fill="#FFFFFF">PYTHON DEVELOPER</tspan>
-  </text>
+  <!-- Animated typing text -->
+  <g clip-path="url(#typingClip)">
 
-  <rect x="625" y="232" width="218" height="34"
-        rx="5" fill="#0B142A"
+    <text x="102" y="258"
+          font-family="monospace"
+          font-size="26"
+          font-weight="bold"
+          fill="#FFFFFF">
+      DATA ANALYTICS &amp; BI
+    </text>
+
+  </g>
+
+  <!-- Moving typing cursor -->
+  <rect x="102" y="238"
+        width="5" height="25"
+        rx="1" fill="#60A5FA">
+
+    <animate
+      attributeName="x"
+      values="102;390;390;102"
+      keyTimes="0;0.45;0.80;1"
+      dur="5s"
+      repeatCount="indefinite"/>
+
+    <animate
+      attributeName="opacity"
+      values="1;1;0;1"
+      dur="0.8s"
+      repeatCount="indefinite"/>
+
+  </rect>
+
+  <!-- Skills indicator -->
+  <rect x="625" y="232"
+        width="218" height="34"
+        rx="5"
+        fill="#0B142A"
         stroke="#35496E"/>
 
   <text x="734" y="254"
         text-anchor="middle"
         font-family="monospace"
-        font-size="14" font-weight="bold"
+        font-size="14"
+        font-weight="bold"
         letter-spacing="1"
         fill="#D6B56D">
-    DATA &amp; BI
+    PYTHON &amp; POWER BI
   </text>
 
   <!-- Secondary description -->
   <text x="78" y="318"
         font-family="Arial, Helvetica, sans-serif"
-        font-size="20" fill="#CBD5E1">
-    Data Analytics  |  Business Intelligence  |  Technology
+        font-size="20"
+        fill="#CBD5E1">
+    Data Analytics | Business Intelligence | Technology
   </text>
 
-  <!-- Footer -->
+  <!-- Footer divider -->
   <line x1="75" y1="345" x2="1205" y2="345"
-        stroke="#34435E" stroke-width="1"/>
+        stroke="#34435E"
+        stroke-width="1"/>
 
+  <!-- Footer information -->
   <text x="75" y="375"
-        font-family="monospace" font-size="15"
+        font-family="monospace"
+        font-size="15"
         fill="#94A3B8">
+
     <tspan fill="#60A5FA">focus</tspan>: data-driven solutions
-    <tspan fill="#64748B">  ·  </tspan>
+    <tspan fill="#64748B"> · </tspan>
     <tspan fill="#D6B56D">status</tspan>: learning &amp; building
+
   </text>
 
   <text x="1205" y="375"
         text-anchor="end"
-        font-family="monospace" font-size="14"
+        font-family="monospace"
+        font-size="14"
         fill="#64748B">
     [ready to innovate]
   </text>
